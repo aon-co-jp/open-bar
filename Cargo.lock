@@ -587,9 +587,9 @@ dependencies = [
 
 [[package]]
 name = "cookie"
-version = "0.18.2"
+version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+checksum = "d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a"
 dependencies = [
  "percent-encoding",
  "time",
@@ -2724,12 +2724,12 @@ dependencies = [
  "open-cpu",
  "open-mqa",
  "open-mqa-dsd",
+ "rstd-thiserror",
  "rubato",
  "serde",
  "serde_json",
  "sonic-rs",
  "symphonia",
- "thiserror 2.0.21",
  "wasapi",
 ]
 
@@ -3356,6 +3356,11 @@ dependencies = [
  "quote",
  "syn 3.0.9",
 ]
+
+[[package]]
+name = "rstd-thiserror"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#dce60d99aae07fec61f98aed40cada90e35df6e0"
 
 [[package]]
 name = "rubato"
