@@ -767,7 +767,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 2.0.119",
+ "syn 3.0.9",
 ]
 
 [[package]]
@@ -2724,12 +2724,12 @@ dependencies = [
  "open-cpu",
  "open-mqa",
  "open-mqa-dsd",
+ "rstd-thiserror",
  "rubato",
  "serde",
  "serde_json",
  "sonic-rs",
  "symphonia",
- "thiserror 2.0.21",
  "wasapi",
 ]
 
@@ -3356,6 +3356,11 @@ dependencies = [
  "quote",
  "syn 3.0.9",
 ]
+
+[[package]]
+name = "rstd-thiserror"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#de62518f9f6b4254e0a0c064f541c74e680122ef"
 
 [[package]]
 name = "rubato"
@@ -4586,7 +4591,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -5139,9 +5144,9 @@ dependencies = [
 
 [[package]]
 name = "wasapi"
-version = "0.27.0"
+version = "0.28.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "58b35dbcb6fae6fbaba9f6f52a22686bb405978ee112ed6eb33d98bd63c97583"
+checksum = "32e4ed60842571ae526fc0acb9b6fdba517eb22d32611ab1f5b7bec128e12425"
 dependencies = [
  "log",
  "num-integer",
